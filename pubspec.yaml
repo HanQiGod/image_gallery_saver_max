@@ -1,0 +1,30 @@
+name: image_gallery_saver_max
+description: Flutter 升级 3.35.7 之后，对 image_gallery_saver 插件的升级（After Flutter upgrade 3.35.7, the upgrade of image_gallery_saver plugins.）。
+version: 2.1.0
+homepage: https://github.com/HanQiGod/image_gallery_saver_max
+
+environment:
+  sdk: '>=2.12.0 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+# For information on the generic Dart part of this file, see the
+# following page: https://www.dartlang.org/tools/pub/pubspec
+
+# The following section is specific to Flutter.
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.imagegallerysavermax
+        pluginClass: ImageGallerySaverPlugin
+      ios:
+        pluginClass: ImageGallerySaverPlugin
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
